@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12131d">
+  <title>Dodge the Blocks</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>DODGE<span class="muted"> / </span>THE BLOCKS</span></div>
+      <div class="header-actions">
+        <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Sound on; mute sound effects">🔊 Sound on</button>
+        <button class="sound-toggle" id="music-toggle" type="button" aria-pressed="true" aria-label="Music on; mute background music">♪ Music on</button>
+        <div class="renderer" id="renderer-status"><span class="dot"></span> Connecting WebGL</div>
+      </div>
+    </header>
+    <section class="topline">
+      <div><p class="eyebrow">SURVIVAL ARCADE</p><h1>Stay in the clear.</h1><p class="intro">Move fast. Dodge the falling blocks. Beat your best.</p></div>
+      <button class="secondary" id="pause" disabled aria-label="Pause game">Ⅱ &nbsp; Pause</button>
+    </section>
+    <div class="layout">
+      <section class="game-card" aria-label="Game">
+        <div class="hud">
+          <div><span>SCORE</span><strong id="score">0000</strong></div>
+          <div><span>LEVEL</span><strong id="level">01</strong></div>
+          <div><span>BEST</span><strong id="best">0000</strong></div>
+        </div>
+        <div class="arena" id="arena">
+          <div id="game"></div>
+          <div id="overlay" class="overlay">
+            <div class="overlay-inner">
+              <div class="game-symbol" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              <p class="eyebrow" id="overlay-kicker">READY?</p>
+              <h2 id="overlay-title">Dodge<br>the Blocks</h2>
+              <p id="overlay-description">Survive as long as you can without hitting a falling block.</p>
+              <button class="primary" id="play" disabled>Play game <span aria-hidden="true">→</span></button>
+              <p id="shortcut" class="shortcut">Press Enter to start</p>
+            </div>
+          </div>
+        </div>
+        <div class="game-footer"><span><span class="dot cyan"></span> You</span><span><span class="dot coral"></span> Falling blocks</span><span id="live-time" class="clock">00:00</span></div>
+        <div class="touch-controls" aria-label="Touch controls">
+          <button data-move="-1" aria-label="Move left">←</button><button data-move="1" aria-label="Move right">→</button>
+        </div>
+      </section>
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>How to play</h2>
+          <div class="instruction"><div class="keys"><kbd>←</kbd><kbd>→</kbd></div><div><strong>Move</strong><p>Arrows or A / D</p></div></div>
+          <div class="instruction"><div class="keys"><kbd>P</kbd></div><div><strong>Pause / resume</strong><p>Take a quick break</p></div></div>
+          <div class="instruction"><div class="keys"><kbd>↔</kbd></div><div><strong>Touch controls</strong><p>Drag or use the buttons.</p></div></div>
+          <div class="tip"><span class="tip-icon">↗</span><p>The longer you survive, the faster the blocks fall.</p></div>
+        </section>
+        <section class="panel leaderboard">
+          <div class="panel-head"><h2>Personal bests</h2><span>TOP 5</span></div>
+          <ol id="scores"></ol>
+          <p class="small-muted">Scores saved on this device.</p>
+        </section>
+      </aside>
+    </div>
+    <footer class="footer"><span>Made with Phaser.js &amp; WebGL</span><span>LAB 3 · 2D ARCADE GAME</span></footer>
+  </main>
+  <script src="vendor/phaser.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
