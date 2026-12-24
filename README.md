@@ -177,3 +177,7 @@ For your submitted repository, capture your own screenshots of the start screen,
 - Sound effects: original generated arcade sound effects.
 - Background music: original generated instrumental arcade track.
 - [Phaser.js](https://phaser.io/) — MIT-licensed game framework; see `vendor/PHASER-LICENSE.md`.
+
+## Live Demo
+
+[Play Dodge the Blocks](https://kimguinal-code.github.io/Dodge-the-Blocks/)
